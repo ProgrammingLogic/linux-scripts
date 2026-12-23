@@ -15,6 +15,7 @@ any time to upgrade or switch versions.
 | --- | --- |
 | `install-godot.sh [version]` | Installs the Godot editor (latest stable, or the version given). |
 | `install-rider.sh [version]` | Installs JetBrains Rider (latest stable, or the version given). |
+| `install-claude-desktop.sh` | Installs Claude Desktop in an Ubuntu 24.04 Distrobox container (named `claude` by default; set `CLAUDE_CONTAINER` to change it) from Anthropic's apt repository, after checking the signing key's fingerprint, and adds it to your app menu. Run it on the host. Unlike the others, it installs into the container rather than `~/.local`; update it with `update-claude-desktop.sh`. |
 
 ### Update scripts (`update-scripts/`)
 
